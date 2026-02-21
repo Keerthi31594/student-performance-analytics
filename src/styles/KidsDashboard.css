@@ -1,0 +1,187 @@
+.kids-dashboard {
+  padding: 30px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  position: relative;
+}
+
+.kids-dashboard .dashboard-header h1 {
+  color: white;
+  font-size: 2.5em;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.kids-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.activity-feed,
+.study-time,
+.overview,
+.pie-chart-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.activity-feed h2,
+.study-time h2,
+.overview h2,
+.pie-chart-card h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.3em;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 10px;
+}
+
+.activity-item {
+  padding: 15px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+}
+
+.activity-level {
+  color: #007bff;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.activity-title {
+  font-size: 1.1em;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.activity-description {
+  color: #666;
+  font-size: 0.9em;
+  margin-bottom: 5px;
+}
+
+.activity-date {
+  color: #999;
+  font-size: 0.8em;
+}
+
+.study-time-comparison {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.week-section h3 {
+  color: #666;
+  font-size: 1em;
+  margin-bottom: 15px;
+}
+
+.study-day {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.study-day .day-name {
+  color: #666;
+}
+
+.study-day .day-hours {
+  font-weight: 600;
+  color: #007bff;
+}
+
+.overview-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.overview-table th {
+  text-align: left;
+  padding: 10px;
+  color: #666;
+  font-weight: 500;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.overview-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.subject-color {
+  margin-right: 10px;
+}
+
+.subject-name {
+  color: #333;
+}
+
+.grade-A-plus {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.grade-A-B {
+  color: #17a2b8;
+  font-weight: 600;
+}
+
+.grade-C {
+  color: #ffc107;
+  font-weight: 600;
+}
+
+.grade-F {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.grade-B-plus {
+  color: #007bff;
+  font-weight: 600;
+}
+
+.pie-chart-placeholder {
+  height: 200px;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.pie-value {
+  background: white;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+  .kids-dashboard {
+    padding: 15px;
+  }
+  
+  .study-time-comparison {
+    grid-template-columns: 1fr;
+  }
+}
