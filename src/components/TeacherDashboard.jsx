@@ -120,18 +120,18 @@ const TeacherDashboard = ({ userData, userRole, onLogout }) => {
     }
   ];
 
-  // Student List Data
+  // Student List Data - UPDATED WITH NEW NAMES
   const studentList = [
-    { id: 1, name: 'John Smith', rollNo: 'CS001', class: 'CS201', attendance: '85%', grade: 'A-', email: 'john@student.com', parent: 'Robert Smith', phone: '555-0101' },
-    { id: 2, name: 'Emma Wilson', rollNo: 'CS002', class: 'CS201', attendance: '92%', grade: 'A', email: 'emma@student.com', parent: 'Sarah Wilson', phone: '555-0102' },
-    { id: 3, name: 'Michael Brown', rollNo: 'CS003', class: 'CS301', attendance: '78%', grade: 'B+', email: 'michael@student.com', parent: 'David Brown', phone: '555-0103' },
-    { id: 4, name: 'Sarah Davis', rollNo: 'CS004', class: 'CS301', attendance: '88%', grade: 'B', email: 'sarah@student.com', parent: 'Lisa Davis', phone: '555-0104' },
-    { id: 5, name: 'James Johnson', rollNo: 'CS005', class: 'CS202', attendance: '95%', grade: 'A-', email: 'james@student.com', parent: 'Mark Johnson', phone: '555-0105' },
-    { id: 6, name: 'Lisa Anderson', rollNo: 'CS006', class: 'CS202', attendance: '82%', grade: 'B+', email: 'lisa@student.com', parent: 'Karen Anderson', phone: '555-0106' },
-    { id: 7, name: 'David Martinez', rollNo: 'CS007', class: 'CS401', attendance: '90%', grade: 'A', email: 'david@student.com', parent: 'Carlos Martinez', phone: '555-0107' },
-    { id: 8, name: 'Jennifer Lee', rollNo: 'CS008', class: 'CS401', attendance: '87%', grade: 'A-', email: 'jennifer@student.com', parent: 'Steven Lee', phone: '555-0108' },
-    { id: 9, name: 'Robert Taylor', rollNo: 'CS009', class: 'CS201', attendance: '79%', grade: 'B', email: 'robert@student.com', parent: 'Patricia Taylor', phone: '555-0109' },
-    { id: 10, name: 'Maria Garcia', rollNo: 'CS010', class: 'CS301', attendance: '94%', grade: 'A', email: 'maria@student.com', parent: 'Jose Garcia', phone: '555-0110' }
+    { id: 1, name: 'Keerthi', rollNo: 'CS001', class: 'CS201', attendance: '85%', grade: 'A-', email: 'keerthi@student.com', parent: 'Keerthi Parent', phone: '555-0101' },
+    { id: 2, name: 'Ramya', rollNo: 'CS002', class: 'CS201', attendance: '92%', grade: 'A', email: 'ramya@student.com', parent: 'Ramya Parent', phone: '555-0102' },
+    { id: 3, name: 'Komali', rollNo: 'CS003', class: 'CS301', attendance: '78%', grade: 'B+', email: 'komali@student.com', parent: 'Komali Parent', phone: '555-0103' },
+    { id: 4, name: 'Hasini', rollNo: 'CS004', class: 'CS301', attendance: '88%', grade: 'B', email: 'hasini@student.com', parent: 'Hasini Parent', phone: '555-0104' },
+    { id: 5, name: 'Janu', rollNo: 'CS005', class: 'CS202', attendance: '95%', grade: 'A-', email: 'janu@student.com', parent: 'Janu Parent', phone: '555-0105' },
+    { id: 6, name: 'Star', rollNo: 'CS006', class: 'CS202', attendance: '82%', grade: 'B+', email: 'star@student.com', parent: 'Star Parent', phone: '555-0106' },
+    { id: 7, name: 'Rameez', rollNo: 'CS007', class: 'CS401', attendance: '90%', grade: 'A', email: 'rameez@student.com', parent: 'Rameez Parent', phone: '555-0107' },
+    { id: 8, name: 'Teja', rollNo: 'CS008', class: 'CS401', attendance: '87%', grade: 'A-', email: 'teja@student.com', parent: 'Teja Parent', phone: '555-0108' },
+    { id: 9, name: 'Vishnu', rollNo: 'CS009', class: 'CS201', attendance: '79%', grade: 'B', email: 'vishnu@student.com', parent: 'Vishnu Parent', phone: '555-0109' },
+    { id: 10, name: 'Sai sri', rollNo: 'CS010', class: 'CS301', attendance: '94%', grade: 'A', email: 'saisri@student.com', parent: 'Sai Sri Parent', phone: '555-0110' }
   ];
 
   // Filter students based on class and search term
@@ -145,7 +145,7 @@ const TeacherDashboard = ({ userData, userRole, onLogout }) => {
     return matchesClass && matchesSearch;
   });
 
-  // Assignments Data
+  // Assignments Data - UPDATED WITH NEW NAMES
   const [assignments, setAssignments] = useState([
     { 
       id: 1, 
@@ -160,9 +160,9 @@ const TeacherDashboard = ({ userData, userRole, onLogout }) => {
       instructions: '1. Create a base class Shape\n2. Create derived classes Circle, Rectangle, Triangle\n3. Override area() method\n4. Submit .java files',
       resources: ['Shape.java template', 'Sample output'],
       submittedStudents: [
-        { name: 'John Smith', rollNo: 'CS001', submittedDate: '2024-02-14', score: null },
-        { name: 'Emma Wilson', rollNo: 'CS002', submittedDate: '2024-02-14', score: null },
-        { name: 'Robert Taylor', rollNo: 'CS009', submittedDate: '2024-02-15', score: null }
+        { name: 'Keerthi', rollNo: 'CS001', submittedDate: '2024-02-14', score: null },
+        { name: 'Ramya', rollNo: 'CS002', submittedDate: '2024-02-14', score: null },
+        { name: 'Vishnu', rollNo: 'CS009', submittedDate: '2024-02-15', score: null }
       ]
     },
     { 
@@ -178,8 +178,8 @@ const TeacherDashboard = ({ userData, userRole, onLogout }) => {
       instructions: 'Download the database schema and write queries for 10 given problems.',
       resources: ['schema.sql', 'questions.pdf'],
       submittedStudents: [
-        { name: 'Michael Brown', rollNo: 'CS003', submittedDate: '2024-02-17', score: null },
-        { name: 'Sarah Davis', rollNo: 'CS004', submittedDate: '2024-02-16', score: null }
+        { name: 'Komali', rollNo: 'CS003', submittedDate: '2024-02-17', score: null },
+        { name: 'Hasini', rollNo: 'CS004', submittedDate: '2024-02-16', score: null }
       ]
     },
     { 
@@ -195,7 +195,7 @@ const TeacherDashboard = ({ userData, userRole, onLogout }) => {
       instructions: 'Implement inorder, preorder, and postorder traversal.',
       resources: ['Tree interface', 'Test cases'],
       submittedStudents: [
-        { name: 'James Johnson', rollNo: 'CS005', submittedDate: '2024-02-19', score: null }
+        { name: 'Janu', rollNo: 'CS005', submittedDate: '2024-02-19', score: null }
       ]
     },
     { 
@@ -211,8 +211,8 @@ const TeacherDashboard = ({ userData, userRole, onLogout }) => {
       instructions: 'Use functional components and hooks. Implement add, delete, and edit features.',
       resources: ['Project requirements', 'UI mockup'],
       submittedStudents: [
-        { name: 'David Martinez', rollNo: 'CS007', submittedDate: '2024-02-23', score: null },
-        { name: 'Jennifer Lee', rollNo: 'CS008', submittedDate: '2024-02-24', score: null }
+        { name: 'Rameez', rollNo: 'CS007', submittedDate: '2024-02-23', score: null },
+        { name: 'Teja', rollNo: 'CS008', submittedDate: '2024-02-24', score: null }
       ]
     },
     { 
@@ -228,9 +228,9 @@ const TeacherDashboard = ({ userData, userRole, onLogout }) => {
       instructions: 'Multiple choice questions on inheritance types and concepts.',
       resources: ['Quiz questions'],
       submittedStudents: [
-        { name: 'John Smith', rollNo: 'CS001', submittedDate: '2024-02-09', score: 18 },
-        { name: 'Emma Wilson', rollNo: 'CS002', submittedDate: '2024-02-09', score: 19 },
-        { name: 'Robert Taylor', rollNo: 'CS009', submittedDate: '2024-02-10', score: 17 }
+        { name: 'Keerthi', rollNo: 'CS001', submittedDate: '2024-02-09', score: 18 },
+        { name: 'Ramya', rollNo: 'CS002', submittedDate: '2024-02-09', score: 19 },
+        { name: 'Vishnu', rollNo: 'CS009', submittedDate: '2024-02-10', score: 17 }
       ]
     }
   ]);

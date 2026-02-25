@@ -40,16 +40,16 @@ const StudentDashboard = ({ userData, userRole, onLogout }) => {
   ];
 
   const [registeredCourses, setRegisteredCourses] = useState([
-    { id: 1, name: 'Object oriented programming', code: 'CS201', credits: 3, instructor: 'Dr. Smith', schedule: 'Mon/Wed 10:00 AM', status: 'Registered' },
-    { id: 2, name: 'Database Systems', code: 'CS301', credits: 4, instructor: 'Prof. Johnson', schedule: 'Tue/Thu 2:00 PM', status: 'Registered' }
+    { id: 1, name: 'Object oriented programming', code: 'CS201', credits: 3, instructor: 'Arepalli Gopi', schedule: 'Mon/Wed 10:00 AM', status: 'Registered' },
+    { id: 2, name: 'Database Systems', code: 'CS301', credits: 4, instructor: 'Deppak', schedule: 'Tue/Thu 2:00 PM', status: 'Registered' }
   ]);
 
   const [availableCourses, setAvailableCourses] = useState([
-    { id: 3, name: 'Artificial Intelligence', code: 'CS501', credits: 4, instructor: 'Dr. Smith', seats: 45, schedule: 'Mon/Wed 9:00-10:30' },
-    { id: 4, name: 'Machine Learning', code: 'CS502', credits: 4, instructor: 'Prof. Johnson', seats: 30, schedule: 'Tue/Thu 10:00-11:30' },
-    { id: 5, name: 'Cloud Computing', code: 'CS503', credits: 3, instructor: 'Dr. Williams', seats: 50, schedule: 'Mon/Wed 2:00-3:30' },
-    { id: 6, name: 'Cyber Security', code: 'CS504', credits: 3, instructor: 'Prof. Martinez', seats: 40, schedule: 'Fri 9:00-12:00' },
-    { id: 7, name: 'Mobile App Development', code: 'CS505', credits: 4, instructor: 'Dr. Smith', seats: 35, schedule: 'Tue/Thu 1:00-2:30' }
+    { id: 3, name: 'Artificial Intelligence', code: 'CS501', credits: 4, instructor: 'Surya Kiran', seats: 45, schedule: 'Mon/Wed 9:00-10:30' },
+    { id: 4, name: 'Machine Learning', code: 'CS502', credits: 4, instructor: 'Dr. P V Sivarambabu', seats: 30, schedule: 'Tue/Thu 10:00-11:30' },
+    { id: 5, name: 'Cloud Computing', code: 'CS503', credits: 3, instructor: 'Prof. Surya Kiran', seats: 50, schedule: 'Mon/Wed 2:00-3:30' },
+    { id: 6, name: 'Cyber Security', code: 'CS504', credits: 3, instructor: 'Prof. Arepalli Gopi', seats: 40, schedule: 'Fri 9:00-12:00' },
+    { id: 7, name: 'Mobile App Development', code: 'CS505', credits: 4, instructor: 'Dr. Deppak', seats: 35, schedule: 'Tue/Thu 1:00-2:30' }
   ]);
 
   const [registrationMessage, setRegistrationMessage] = useState({ show: false, type: '', message: '' });
@@ -187,7 +187,7 @@ const StudentDashboard = ({ userData, userRole, onLogout }) => {
     { 
       name: 'Object oriented programming', 
       code: 'CS201', 
-      instructor: 'Dr. Smith', 
+      instructor: 'Prof. Arepalli Gopi', 
       progress: 75,
       credits: 3,
       grade: 'A-',
@@ -199,7 +199,7 @@ const StudentDashboard = ({ userData, userRole, onLogout }) => {
     { 
       name: 'Fundamentals of database systems', 
       code: 'CS301', 
-      instructor: 'Prof. Johnson', 
+      instructor: 'Dr. Deppak', 
       progress: 60,
       credits: 4,
       grade: 'B+',
@@ -211,7 +211,7 @@ const StudentDashboard = ({ userData, userRole, onLogout }) => {
     { 
       name: 'Data Structures & Algorithms', 
       code: 'CS202', 
-      instructor: 'Dr. Williams', 
+      instructor: 'Prof. Surya Kiran', 
       progress: 45,
       credits: 4,
       grade: 'B',
@@ -223,7 +223,7 @@ const StudentDashboard = ({ userData, userRole, onLogout }) => {
     { 
       name: 'Web Development', 
       code: 'CS401', 
-      instructor: 'Prof. Martinez', 
+      instructor: 'Dr. P V Sivarambabu', 
       progress: 30,
       credits: 3,
       grade: 'A',
@@ -235,10 +235,10 @@ const StudentDashboard = ({ userData, userRole, onLogout }) => {
   ];
 
   const instructors = [
-    { name: 'Dr. Smith', department: 'Computer Science', courses: ['OOP', 'DSA'], email: 'smith@university.edu' },
-    { name: 'Prof. Johnson', department: 'Information Technology', courses: ['Database Systems'], email: 'johnson@university.edu' },
-    { name: 'Dr. Williams', department: 'Computer Science', courses: ['Algorithms'], email: 'williams@university.edu' },
-    { name: 'Prof. Martinez', department: 'Web Development', courses: ['Web Dev'], email: 'martinez@university.edu' }
+    { name: 'Prof. Arepalli Gopi', department: 'Computer Science', courses: ['OOP', 'Cyber Security'], email: 'agopi@university.edu' },
+    { name: 'Dr. Deppak', department: 'Information Technology', courses: ['Database Systems', 'Mobile Dev'], email: 'deppak@university.edu' },
+    { name: 'Prof. Surya Kiran', department: 'Computer Science', courses: ['AI', 'Algorithms', 'Cloud Computing'], email: 'suryakiran@university.edu' },
+    { name: 'Dr. P V Sivarambabu', department: 'Web Development', courses: ['Web Dev', 'ML'], email: 'pvsivarambabu@university.edu' }
   ];
 
   const results = [

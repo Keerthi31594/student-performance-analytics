@@ -3,8 +3,8 @@ import '../styles/KidsDashboard.css';
 
 const KidsDashboard = ({ userData, onLogout }) => {
   const activities = [
-    { level: 'Level 1', title: 'Sling King', description: 'Olivia can now identify different alphabets, colors and shapes.', date: 'April 15' },
-    { level: 'Level 3', title: 'Simple Colors', description: 'Olivia can now identify different alphabets, colors and shapes.', date: 'April 16' },
+    { level: 'Level 1', title: 'Sling King', description: 'Parnika can now identify different alphabets, colors and shapes.', date: 'April 15' },
+    { level: 'Level 3', title: 'Simple Colors', description: 'Parnika can now identify different alphabets, colors and shapes.', date: 'April 16' },
     { level: 'Level 5', title: 'Animal Memory', description: 'Skill Failed', date: 'April 17' }
   ];
 
